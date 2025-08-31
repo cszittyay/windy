@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "WindyAPI", "WindyAPI.fsproj", "{33F7F221-AAB9-492F-8FFC-6221E6F40CE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33F7F221-AAB9-492F-8FFC-6221E6F40CE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33F7F221-AAB9-492F-8FFC-6221E6F40CE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33F7F221-AAB9-492F-8FFC-6221E6F40CE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33F7F221-AAB9-492F-8FFC-6221E6F40CE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2645D203-A90F-45B0-88F4-486F50E7CCBE}
+	EndGlobalSection
+EndGlobal
